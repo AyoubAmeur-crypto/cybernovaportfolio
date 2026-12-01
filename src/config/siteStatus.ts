@@ -9,7 +9,7 @@
  * 2. Environment variables: `MAINTENANCE_MODE` or `VITE_MAINTENANCE_MODE` (also `SERVICE_DOWN` / `VITE_SERVICE_DOWN`)
  * 3. Code fallback constant `MAINTENANCE_MODE` below
  */
-export const MAINTENANCE_MODE: boolean = true;
+export const MAINTENANCE_MODE: boolean = false;
 
 // Backwards-compatible alias
 export const SERVICE_DOWN: boolean = MAINTENANCE_MODE;
